@@ -1,0 +1,15 @@
+{
+	"Magmastream Event": {
+		"scope": "javascript,typescript",
+		"prefix": "msev",
+		"body": [
+			"import { magmaLog } from \"@/magmastream\"",
+			"import type { MagmastreamEventHandler } from \"@/types\"",
+			"import { ManagerEventTypes } from \"magmastream\"",
+			"",
+			"export const name = ManagerEventTypes.$1",
+			"",
+			"export const handler: MagmastreamEventHandler<typeof name> = ($2) => $0",
+		]
+	}
+}

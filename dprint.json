@@ -1,0 +1,21 @@
+{
+	"lineWidth": 135,
+	"useTabs": true,
+	"typescript": {
+		"newLineKind": "lf",
+		"quoteProps": "asNeeded",
+		"quoteStyle": "preferDouble",
+		"useBraces": "whenNotSingleLine",
+		"singleBodyPosition": "sameLine",
+		"arrowFunction.useParentheses": "preferNone",
+		"constructorType.spaceAfterNewKeyword": true,
+		"constructSignature.spaceAfterNewKeyword": true,
+		"preferHanging": true,
+		"semicolons": "asi",
+	},
+	"includes": ["**/*.{ts,tsx,json}"],
+	"plugins": [
+		"npm:@dprint/typescript@0.101.0",
+		"npm:@dprint/json@0.26.0"
+	]
+}

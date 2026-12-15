@@ -1,0 +1,21 @@
+{
+	"name": "endoliteoceanic",
+	"private": true,
+	"type": "module",
+	"module": "src/index.ts",
+	"scripts": {
+		"typecheck": "bun check",
+		"start": "bun src/index.ts"
+	},
+	"dependencies": {
+		"ansis": "^4.5.0",
+		"magmastream": "^3.0.0",
+		"oceanic.js": "^1.16.0"
+	},
+	"devDependencies": {
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^7"
+	}
+}

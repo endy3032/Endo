@@ -1,0 +1,14 @@
+{
+	"editor.defaultFormatter": "dprint.dprint",
+	"editor.formatOnSave": true,
+	"editor.formatOnPaste": true,
+	"[json]": {
+		"editor.defaultFormatter": "dprint.dprint"
+	},
+	"[typescript]": {
+		"editor.defaultFormatter": "dprint.dprint"
+	},
+	"explorer.fileNesting.patterns": {
+		"package.json": "bun.lock, tsconfig.json, dprint.json, .gitignore, .env",
+	},
+}
